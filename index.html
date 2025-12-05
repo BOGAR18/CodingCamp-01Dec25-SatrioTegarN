@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegant Company Profile</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#our-profile">Our Profile</a></li>
+            <li><a href="#message-us">Message Us</a></li>
+        </ul>
+    </nav>
+
+    <section id="home">
+        <div class="home-content">
+            <h1>Hi <span id="welcomeName">Guest</span>, Welcome to Our Company</h1>
+            <div class="banner">
+                <img src="https://uwm.edu/news/wp-content/uploads/sites/41/2020/02/Grad_ZarandiRocket_BannerImage_1500x650_iStock-487797752.jpg" alt="Company Banner">
+            </div>
+        </div>
+    </section>
+
+    <section id="our-profile">
+        <h2>Our Headquarters</h2>
+        <div class="hq-sections">
+            <div class="hq-item">
+                <img src="https://cdn-icons-png.flaticon.com/128/3774/3774307.png" alt="About">
+                <h3>About Us</h3>
+                <p>A forward-thinking company dedicated to innovation and excellence.</p>
+            </div>
+            <div class="hq-item">
+                <img src="https://cdn-icons-png.flaticon.com/128/603/603155.png" alt="Mission">
+                <h3>Our Mission</h3>
+                <p>Delivering cutting-edge solutions that transform industries.</p>
+            </div>
+            <div class="hq-item">
+                <img src="https://cdn-icons-png.flaticon.com/128/4221/4221419.png" alt="Vision">
+                <h3>Our Vision</h3>
+                <p>To be a global leader in technological advancement and customer satisfaction.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="message-us">
+        <h2>Contact Us</h2>
+        <form id="contactForm">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message" required></textarea>
+            </div>
+            <button type="submit">Send Message</button>
+        </form>
+        <div id="formOutput"></div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

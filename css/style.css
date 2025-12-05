@@ -1,0 +1,227 @@
+/* Modern, Elegant Professional Design */
+:root {
+    --primary-color: #2c3e50;
+    --secondary-color: #34495e;
+    --accent-color: #3498db;
+    --light-background: #f4f6f7;
+    --text-color: #2c3e50;
+    --subtle-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', Roboto, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--light-background);
+}
+
+/* Elegant Navigation */
+nav {
+    background-color: var(--primary-color);
+    padding: 1rem 0;
+    box-shadow: var(--subtle-shadow);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    transition: color 0.3s ease;
+    position: relative;
+}
+
+nav ul li a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: var(--accent-color);
+    transition: width 0.3s ease;
+}
+
+nav ul li a:hover::after {
+    width: 100%;
+}
+
+/* Sections with Elegant Spacing */
+section {
+    padding: 6rem 2rem 4rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#home {
+    background: linear-gradient(135deg, var(--light-background) 0%, #ffffff 100%);
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#home h1 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.banner img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: var(--subtle-shadow);
+}
+
+/* Elegant Headquarters Section */
+#our-profile {
+    background-color: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.hq-sections {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 3rem;
+}
+
+.hq-item {
+    flex: 1;
+    padding: 2rem;
+    margin: 0 15px;
+    text-align: center;
+    background-color: var(--light-background);
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hq-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.hq-item img {
+    max-width: 100px;
+    margin-bottom: 1.5rem;
+    filter: grayscale(30%);
+    transition: filter 0.3s ease;
+}
+
+.hq-item:hover img {
+    filter: grayscale(0%);
+}
+
+/* Elegant Form Styling */
+#message-us {
+    background-color: white;
+}
+
+#contactForm {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: var(--light-background);
+    padding: 3rem;
+    border-radius: 15px;
+    box-shadow: var(--subtle-shadow);
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--secondary-color);
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+
+button {
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #2980b9;
+    transform: translateY(-3px);
+}
+
+#formOutput {
+    margin-top: 1.5rem;
+    text-align: center;
+    font-weight: 500;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .hq-sections {
+        flex-direction: column;
+    }
+
+    .hq-item {
+        margin: 15px 0;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
